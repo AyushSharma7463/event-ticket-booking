@@ -1,4 +1,4 @@
-# Incubyte Event Ticket Booking System
+#  Event Ticket Booking System
 
 A TypeScript, Express and PostgreSQL application for browsing events and booking tickets. The backend uses Prisma, JWT authentication, Zod validation and Vitest/Supertest. The React, TypeScript and Vite frontend connects to the API for user and admin workflows.
 
